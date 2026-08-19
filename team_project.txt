@@ -3,3 +3,4 @@ Version 1.0
 Feature B implemented
 Feature A impelemnted
 this chang is not neccessary but just for testing rebase
+this is a new change in the file for testing the rebase
